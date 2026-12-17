@@ -1,0 +1,58 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="22dp"
+    android:gravity="center"
+    android:background="#F1F5F9">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ADMIN DASHBOARD"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#123456"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:id="@+id/complaintDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Complaint Details"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:background="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Pending"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="15dp"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/pendingBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PENDING"/>
+
+    <Button
+        android:id="@+id/approvedBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="APPROVED"/>
+
+    <Button
+        android:id="@+id/completedBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="COMPLETED"/>
+
+</LinearLayout>
